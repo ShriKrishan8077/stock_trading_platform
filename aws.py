@@ -8,7 +8,7 @@ class AWSService:
     def __init__(self):
         # AWS Configuration
         self.region = 'us-east-1'
-        self.topic_arn = 'arn:aws:sns:us-east-1:086227530655:stock-trading-notifications'
+        self.topic_arn = 'arn:aws:sns:us-east-1:127214193246:stock_trading_notification'
 
         # Initialize AWS services
         try:
@@ -137,3 +137,4 @@ class AWSService:
 # Global AWS service instance
 
 aws_service = AWSService()
+
